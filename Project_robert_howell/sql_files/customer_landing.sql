@@ -11,4 +11,4 @@ CREATE EXTERNAL TABLE IF NOT EXISTS stedi.customer_landing (
   shareWithFriendsAsOfDate bigint
 )
 ROW FORMAT SERDE 'org.openx.data.jsonserde.JsonSerDe'
-LOCATION 's3://rhporject/customer/landing/';
+LOCATION 's3://rhproject/customer/landing/';
